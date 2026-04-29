@@ -1,0 +1,24 @@
+# Environment
+.env
+.env.opensource
+.env.local
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+
+# PAPR submodule outputs
+papr/.env.opensource
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

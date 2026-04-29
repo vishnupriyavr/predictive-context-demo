@@ -1,0 +1,7 @@
+fastapi==0.110.0
+uvicorn==0.27.1
+streamlit==1.32.0
+networkx==3.2.1
+redis==5.0.1
+cartesia==3.0.0
+python-dotenv==1.0.1
